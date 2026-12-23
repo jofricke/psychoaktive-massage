@@ -1,16 +1,62 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import content from "../data/homepage.json";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title={content.seoTitle} description={content.seoDescription}>
+  <section id="start">
+    <h1>{content.heroTitle}</h1>
+    <p class="lead">{content.heroLead}</p>
+    <p>{content.heroText}</p>
+    <p>{content.scienceIntro}</p>
+    <ul>
+      {content.sciencePoints.map((point) => <li>{point}</li>)}
+    </ul>
+  </section>
+
+  <section id="ansatz">
+    <h2>{content.approachTitle}</h2>
+    <p>{content.approachText}</p>
+    <p><strong>Ablauf & Setting:</strong> {content.approachProcess}</p>
+  </section>
+
+  <section id="angebot">
+    <h2>{content.offersTitle}</h2>
+    <div class="offer-grid">
+      {content.offers.map((offer) => (
+        <div class="offer-item">
+          <h3>{offer.title}</h3>
+          <p class="meta">Gesamtdauer: {offer.duration}</p>
+          <p>{offer.description}</p>
+          <p><strong>Ausgleich:</strong> {offer.price}</p>
+        </div>
+      ))}
+    </div>
+    <div class="info-box">
+      <h3>{content.guidanceTitle}</h3>
+      <p>{content.guidanceText}</p>
+      <p class="meta"><strong>Wichtiger Hinweis:</strong> {content.healthNotice}</p>
+    </div>
+  </section>
+
+  <section id="fragen">
+    <h2>{content.faqTitle}</h2>
+    <p class="lead">{content.faqIntro}</p>
+    {content.faqs.map((faq) => (
+      <div class="faq-item">
+        <h3>{faq.question}</h3>
+        <p>{faq.answer}</p>
+      </div>
+    ))}
+  </section>
+
+  <section id="kontakt">
+    <h2>{content.contactTitle}</h2>
+    <p>{content.contactIntro}</p>
+    <p>
+      <strong>E-Mail:</strong> <a href={`mailto:${content.email}`}>{content.email}</a><br />
+      <strong>Telefon:</strong> <a href={`tel:${content.phone.replaceAll(" ", "")}`}>{content.phone}</a><br />
+      <strong>Ort:</strong> {content.address}
+    </p>
+  </section>
+</BaseLayout>

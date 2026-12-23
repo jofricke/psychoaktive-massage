@@ -1,0 +1,103 @@
+media:
+  input: public
+  output: /
+
+content:
+  - name: homepage
+    label: Startseite
+    type: file
+    path: src/data/homepage.json
+    format: json
+    fields:
+      - name: seoTitle
+        label: Seitentitel für Suchmaschinen
+        type: string
+      - name: seoDescription
+        label: Kurzbeschreibung für Suchmaschinen
+        type: text
+      - name: heroTitle
+        label: Hauptüberschrift
+        type: string
+      - name: heroLead
+        label: Einführungstext
+        type: text
+      - name: heroText
+        label: Beschreibung der Methode
+        type: text
+      - name: scienceIntro
+        label: Einführung zu den Grundlagen
+        type: text
+      - name: sciencePoints
+        label: Grundlagen
+        type: string
+        list: true
+      - name: approachTitle
+        label: Überschrift zum Ansatz
+        type: string
+      - name: approachText
+        label: Beschreibung des Ansatzes
+        type: text
+      - name: approachProcess
+        label: Ablauf der Sitzung
+        type: text
+      - name: offersTitle
+        label: Überschrift zum Angebot
+        type: string
+      - name: offers
+        label: Sitzungen und Preise
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Name der Sitzung
+            type: string
+          - name: duration
+            label: Dauer
+            type: string
+          - name: description
+            label: Beschreibung
+            type: text
+          - name: price
+            label: Preis
+            type: string
+      - name: guidanceTitle
+        label: Überschrift für Hinweise
+        type: string
+      - name: guidanceText
+        label: Vorbereitung und Nachruhe
+        type: text
+      - name: healthNotice
+        label: Gesundheitlicher Hinweis
+        type: text
+      - name: faqTitle
+        label: Überschrift der häufigen Fragen
+        type: string
+      - name: faqIntro
+        label: Einführung zu den häufigen Fragen
+        type: text
+      - name: faqs
+        label: Fragen und Antworten
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Frage
+            type: string
+          - name: answer
+            label: Antwort
+            type: text
+      - name: contactTitle
+        label: Kontaktüberschrift
+        type: string
+      - name: contactIntro
+        label: Kontakttext
+        type: text
+      - name: email
+        label: E-Mail-Adresse
+        type: string
+      - name: phone
+        label: Telefonnummer
+        type: string
+      - name: address
+        label: Adresse
+        type: string

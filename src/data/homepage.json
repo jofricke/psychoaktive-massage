@@ -1,0 +1,70 @@
+{
+  "seoTitle": "Psychoaktive Massage – Ruhiger Raum für Körperwahrnehmung",
+  "seoDescription": "Informationen zu Haltung, Ablauf, Rahmenbedingungen und Kontakt für psychoaktive Massage.",
+  "heroTitle": "Achtsame Berührung. Zeit zum Ankommen.",
+  "heroLead": "Ein geschützter, ruhiger Rahmen für bewusste Körperwahrnehmung, Entschleunigung und tiefe Regeneration.",
+  "heroText": "Die Psychoaktive Massage nach Gabriele Mariell Kiebgis® unterstützt insbesondere Menschen mit psychophysischen Belastungen in ihrem Heilungsprozess. Ihre Wirksamkeit wird durch eine spezielle therapeutische Berührung auf der Haut, die in eine textilfreie Ganzkörpermassage eingewoben ist, ausgelöst.",
+  "scienceIntro": "Die biologischen und neurobiologischen Grundlagen dieser psychoaktiven Massageberührung sind:",
+  "sciencePoints": [
+    "Funktionen und Stimulationen der c-taktilen Afferenzen",
+    "Zusammenspiel von Haut und Gehirn",
+    "Stärkung und Stabilisierung des Immunsystems",
+    "Interozeption, das komplexe System der Körperwahrnehmung",
+    "Emotionale und psychologische Anatomie",
+    "Bedeutung der Körperordnung in der Massageausführung"
+  ],
+  "approachTitle": "Über mich & Ansatz",
+  "approachText": "Im Mittelpunkt steht eine ruhige, präsente Begegnung auf Augenhöhe. Jede Sitzung orientiert sich an deinem aktuellen Befinden und gibt dem Körper Raum, Spannung wahrzunehmen und loszulassen.",
+  "approachProcess": "Zu Beginn nehmen wir uns Zeit für ein kurzes Vorgespräch, um Anliegen, Grenzen und den Rahmen zu klären. Darauf folgt die eigentliche Massage in ruhiger Atmosphäre, abgeschlossen durch eine ungestörte Nachruhezeit.",
+  "offersTitle": "Angebot & Rahmen",
+  "offers": [
+    {
+      "title": "Einzelsitzung – Kennenlernen & Basis",
+      "duration": "ca. 90 Minuten (inkl. Vor- und Nachgespräch)",
+      "description": "Ausreichend Zeit zum Ankommen, für eine ausführliche Behandlung und eine ruhige Integrationsphase im Anschluss.",
+      "price": "110 €"
+    },
+    {
+      "title": "Vertiefte Sitzung",
+      "duration": "ca. 120 Minuten (inkl. Vor- und Nachgespräch)",
+      "description": "Für Prozesse, die mehr Ruhe und Langsamkeit benötigen.",
+      "price": "140 €"
+    }
+  ],
+  "guidanceTitle": "Vorbereitung, Nachbereitung & wichtige Hinweise",
+  "guidanceText": "Bitte plane nach der Sitzung möglichst keine unmittelbaren Anschlusstermine ein, damit die Wirkung ruhig nachklingen kann.",
+  "healthNotice": "Mein Angebot dient der Entspannung, Selbsterfahrung und Körperwahrnehmung. Es ersetzt keine ärztliche, heilpraktische oder psychotherapeutische Diagnose oder Behandlung. Bei akuten körperlichen oder psychischen Beschwerden halte bitte vorab Rücksprache mit medizinischem Fachpersonal.",
+  "faqTitle": "Fragen & Antworten",
+  "faqIntro": "Hier findest du vorab einige Antworten zur Massage und zum gemeinsamen Rahmen. Alles Weitere können wir in einem persönlichen Vorgespräch klären.",
+  "faqs": [
+    {
+      "question": "Was bedeutet psychoaktive Massage?",
+      "answer": "Sie verbindet achtsame, langsame Berührung mit bewusster Körperwahrnehmung. Im Mittelpunkt steht, Empfindungen wahrzunehmen und ihnen in einem geschützten Rahmen nachzuspüren. Tempo und Ablauf richten sich nach dem Gespräch und deinem aktuellen Befinden."
+    },
+    {
+      "question": "Für wen kann das Angebot passend sein?",
+      "answer": "Das Angebot richtet sich an Menschen, die sich Zeit für Entspannung, Selbstwahrnehmung und achtsame Berührung nehmen möchten. Auch bei psychischen oder körperlichen Belastungen kann Berührung als ergänzende Unterstützung erlebt werden. Die Massage ersetzt keine ärztliche, heilpraktische oder psychotherapeutische Diagnose oder Behandlung."
+    },
+    {
+      "question": "Wie unterscheidet sie sich von einer klassischen Wellnessmassage?",
+      "answer": "Neben der Berührung ist die bewusste Wahrnehmung ein wichtiger Teil der Sitzung. Vorher besprechen wir Anliegen, Wünsche und Grenzen. Während der Massage bleibt Raum, Empfindungen mitzuteilen und den Ablauf bei Bedarf anzupassen. Danach ist Zeit zum Nachruhen und für einen kurzen Austausch."
+    },
+    {
+      "question": "Muss ich während der Sitzung sprechen?",
+      "answer": "Nein. Du kannst jederzeit sagen, was sich stimmig oder unstimmig anfühlt, eine Pause wünschen oder die Sitzung beenden. Ebenso ist es in Ordnung, während der Massage still zu sein. Deine Rückmeldung und dein Einverständnis bestimmen den gemeinsamen Rahmen."
+    },
+    {
+      "question": "Wie gehen wir mit Grenzen und Vertraulichkeit um?",
+      "answer": "Grenzen, Berührungswünsche und offene Fragen besprechen wir vor Beginn. Vereinbarungen können jederzeit geändert werden. Persönliche Informationen aus dem Gespräch behandle ich vertraulich."
+    },
+    {
+      "question": "Was sollte ich bei Beschwerden beachten?",
+      "answer": "Wenn du akute körperliche oder psychische Beschwerden hast oder unsicher bist, ob eine Sitzung gerade passend ist, kläre dies bitte vorab mit medizinischem Fachpersonal. Eine Massage ist kein Ersatz für notwendige medizinische oder psychotherapeutische Versorgung."
+    }
+  ],
+  "contactTitle": "Kontakt & Standort",
+  "contactIntro": "Termine vergebe ich ausschließlich nach vorheriger Vereinbarung per E-Mail oder Telefon.",
+  "email": "sabine-wolter@gmx.de",
+  "phone": "+49 170 1118782",
+  "address": "Praxisraum Am Mühlenberg 32, 37154 Northeim"
+}
