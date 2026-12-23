@@ -225,7 +225,7 @@ a {
 @media (max-width: 48rem) {
   body::before {
     background-image:
-      linear-gradient(rgba(247, 243, 237, 0.34), rgba(247, 243, 237, 0.34)),
+      linear-gradient(rgba(247, 243, 237, 0.78), rgba(247, 243, 237, 0.78)),
       var(--page-background-mobile, var(--page-background));
     background-position: center top;
   }
