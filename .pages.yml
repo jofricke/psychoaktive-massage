@@ -15,6 +15,10 @@ content:
       - name: seoDescription
         label: Kurzbeschreibung für Suchmaschinen
         type: text
+      - name: mobileBackgroundImage
+        label: Hintergrundbild für Mobilgeräte
+        description: Optionales Hochkantbild. Wenn leer, wird das normale Hintergrundbild verwendet.
+        type: image
       - name: heroTitle
         label: Hauptüberschrift
         type: string

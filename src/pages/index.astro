@@ -3,7 +3,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import content from "../data/homepage.json";
 ---
 
-<BaseLayout title={content.seoTitle} description={content.seoDescription}>
+<BaseLayout
+  title={content.seoTitle}
+  description={content.seoDescription}
+  mobileBackgroundImage={content.mobileBackgroundImage}
+>
   <section id="start">
     <h1>{content.heroTitle}</h1>
     <p class="lead">{content.heroLead}</p>

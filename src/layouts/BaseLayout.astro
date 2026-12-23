@@ -4,10 +4,14 @@ import "../styles/global.css";
 interface Props {
   title: string;
   description: string;
+  mobileBackgroundImage?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, mobileBackgroundImage } = Astro.props;
 const base = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/`;
+const mobileBackgroundUrl = mobileBackgroundImage
+  ? `${base}${mobileBackgroundImage.replace(/^\/+/, "")}`
+  : undefined;
 ---
 
 <!doctype html>
@@ -18,7 +22,9 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/`;
     <meta name="description" content={description} />
     <title>{title}</title>
   </head>
-  <body style={`--page-background: url("${base}background.jpg")`}>
+  <body
+    style={`--page-background: url("${base}background.jpg");${mobileBackgroundUrl ? ` --page-background-mobile: url("${mobileBackgroundUrl}");` : ""}`}
+  >
     <header>
       <a href={base} class="site-title">
         <span class="site-title-main">Psychoaktive Massage</span>
