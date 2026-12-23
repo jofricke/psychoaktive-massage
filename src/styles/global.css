@@ -31,10 +31,23 @@ html {
 body {
   margin: 0;
   padding: 0 1.5rem;
-  background:
+  position: relative;
+  isolation: isolate;
+  background-color: var(--bg);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
     linear-gradient(rgba(247, 243, 237, 0.78), rgba(247, 243, 237, 0.78)),
-    var(--page-background) center / cover fixed,
-    var(--bg);
+    var(--page-background);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 header,
@@ -210,11 +223,10 @@ a {
 }
 
 @media (max-width: 48rem) {
-  body {
+  body::before {
     background-image:
-      linear-gradient(rgba(247, 243, 237, 0.78), rgba(247, 243, 237, 0.78)),
+      linear-gradient(rgba(247, 243, 237, 0.34), rgba(247, 243, 237, 0.34)),
       var(--page-background-mobile, var(--page-background));
-    background-attachment: scroll;
     background-position: center top;
   }
 }
